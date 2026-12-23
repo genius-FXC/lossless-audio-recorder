@@ -1,0 +1,22 @@
+# Build artifacts
+LosslessRecorder.exe
+*.pdb
+bin/
+obj/
+
+# Test & recorded audio files
+selftest_output/
+*.wav
+*.flac
+*.mp3
+
+# Python cache
+__pycache__/
+*.pyc
+
+# IDE / OS
+.vs/
+.vscode/
+.idea/
+Thumbs.db
+Desktop.ini
